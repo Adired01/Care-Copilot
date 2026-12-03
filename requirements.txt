@@ -1,0 +1,8 @@
+pydantic>=2.6
+fastapi>=0.110
+uvicorn>=0.29
+pytest>=8.0
+# optional
+anthropic>=0.40   # CARECOPILOT_LLM=anthropic
+boto3>=1.34       # CARECOPILOT_LLM=bedrock
+mlflow>=2.12      # eval tracking

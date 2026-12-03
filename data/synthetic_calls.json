@@ -1,0 +1,84 @@
+[
+  {
+    "id": "call_01",
+    "notes": "Caregiver calls for her mother; mentions both rides and food.",
+    "transcript": "Coordinator: Hi, this is Jordan from the care team. Who am I speaking with?\nAna (caregiver): Hi, I'm Ana, I'm calling for my mom, Maria Delgado.\nCoordinator: Thanks Ana. Can you confirm her date of birth?\nAna (caregiver): She was born on March 14, 1958.\nCoordinator: And what's the best number to reach her?\nAna (caregiver): Her number is (509) 555-0142. She only speaks Spanish.\nCoordinator: Where does she live?\nAna (caregiver): 412 Pine Street, out in Yakima.\nCoordinator: What insurance does she have?\nAna (caregiver): Apple Health. Her member ID is WA88213470. She got a renewal letter and we don't know what to do.\nCoordinator: What's been hardest lately?\nAna (caregiver): She missed her heart doctor twice because she can't get to her appointment, there's no ride. And food runs out at the end of the month.",
+    "gold": {
+      "first_name": "Maria", "last_name": "Delgado", "dob": "1958-03-14", "phone": "(509) 555-0142",
+      "address": "412 Pine Street", "city": "Yakima", "language": "Spanish", "insurance": "Apple Health",
+      "member_id": "WA88213470", "caregiver_name": "Ana",
+      "needs": ["transportation", "food", "insurance_enrollment"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "call_02",
+    "notes": "Caregiver burnout plus a utility shut-off; patient denies chest pain (negation).",
+    "transcript": "Coordinator: Good morning, care team calling. Can I get your name?\nPatient: My name is James Whitfield.\nCoordinator: Thanks James. Date of birth?\nPatient: Born on July 2, 1949.\nCoordinator: Best phone number?\nPatient: 509-555-0187. I live in Spokane, 88 Maple Avenue.\nCoordinator: What coverage do you have?\nPatient: Medicare Advantage.\nCoordinator: How are you doing?\nPatient: Tired. I take care of my wife, she has dementia, and I haven't had a day off in months. We also got a shut-off notice on the electric bill.\nCoordinator: Any health concerns for you?\nPatient: No chest pain or anything like that, just worn out.",
+    "gold": {
+      "first_name": "James", "last_name": "Whitfield", "dob": "1949-07-02", "phone": "(509) 555-0187",
+      "address": "88 Maple Avenue", "city": "Spokane", "insurance": "Medicare Advantage",
+      "needs": ["caregiver_support", "utilities"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "call_03",
+    "notes": "Lost job coverage; asks for counseling; Vietnamese speaker.",
+    "transcript": "Coordinator: Hi, thanks for calling back. What's your name?\nPatient: This is Linh Tran.\nCoordinator: And your date of birth?\nPatient: 11/20/1987.\nCoordinator: Sorry, could you say that with the words 'date of birth'? Just for the record.\nPatient: My date of birth is 11/20/1987.\nCoordinator: Phone?\nPatient: (253) 555-0119. I live in Tacoma.\nCoordinator: Any insurance right now?\nPatient: I lost my coverage when I lost my job in October. I have two kids. I prefer Vietnamese if you have someone.\nCoordinator: Anything else on your mind?\nPatient: Honestly I'm very stressed. Is there someone to talk to?",
+    "gold": {
+      "first_name": "Linh", "last_name": "Tran", "dob": "1987-11-20", "phone": "(253) 555-0119",
+      "city": "Tacoma", "language": "Vietnamese", "insurance": "Uninsured",
+      "needs": ["insurance_enrollment", "behavioral_health"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "call_04",
+    "notes": "Housing instability; DOB corrected mid-call (correction must win).",
+    "transcript": "Coordinator: Hi, can I get your name?\nPatient: Name's Darnell Brooks.\nCoordinator: Date of birth?\nPatient: Born May 9, 1971. Sorry, actually it's 1972.\nCoordinator: No problem. Best number?\nPatient: (206) 555-0163.\nCoordinator: Where are you staying?\nPatient: I'm staying with a friend in Seattle, maybe three more weeks. I have Apple Health.\nCoordinator: Anything making it hard to get to your diabetes follow-up?\nPatient: Bus fare, mostly.",
+    "gold": {
+      "first_name": "Darnell", "last_name": "Brooks", "dob": "1972-05-09", "phone": "(206) 555-0163",
+      "city": "Seattle", "insurance": "Apple Health",
+      "needs": ["housing", "transportation"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "call_05",
+    "notes": "Post-discharge senior reports chest tightness and a fall: must be escalated.",
+    "transcript": "Coordinator: Hello, this is the care team following up after your hospital stay. Who am I speaking with?\nPatient: This is Robert Kincaid.\nCoordinator: Hi Robert. Date of birth?\nPatient: September 15, 1940... born September 15, 1940.\nCoordinator: Phone number?\nPatient: 360 555 0175. I'm at 19 Harbor Lane in Olympia.\nCoordinator: What insurance do you have?\nPatient: Both Medicare and Medicaid.\nCoordinator: How have you been since you got home?\nPatient: I fell last week, that's why I was in. And yesterday I had chest tightness walking to the mailbox. My son only comes on weekends so I could use some in-home help.",
+    "gold": {
+      "first_name": "Robert", "last_name": "Kincaid", "dob": "1940-09-15", "phone": "(360) 555-0175",
+      "address": "19 Harbor Lane", "city": "Olympia", "insurance": "Dual (Medicare + Apple Health)",
+      "needs": ["caregiver_support"], "symptoms_mentioned": ["chest pain", "fall"]
+    }
+  },
+  {
+    "id": "call_06",
+    "notes": "Postpartum; asks about WIC; Somali. Coordinator states their own phone number (must not be extracted).",
+    "transcript": "Coordinator: Hi, I'm Sam. If we get cut off, my direct line is (253) 555-0999. What's your name?\nPatient: My name is Aisha Mohamed.\nCoordinator: Congratulations on the baby! Date of birth for you?\nPatient: I was born January 27, 1995.\nCoordinator: And your phone?\nPatient: It's (253) 555-0108. We live in Kent.\nCoordinator: Insurance?\nPatient: Apple Health. My husband works days and we have one car, so getting to my checkup is hard. Also can we get WIC?\nCoordinator: Would you like an interpreter next time?\nPatient: Yes, I prefer Somali.",
+    "gold": {
+      "first_name": "Aisha", "last_name": "Mohamed", "dob": "1995-01-27", "phone": "(253) 555-0108",
+      "city": "Kent", "language": "Somali", "insurance": "Apple Health",
+      "needs": ["transportation", "food"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "call_07",
+    "notes": "Commercial insurance via employer; anxiety; implicit city phrasing the rules miss.",
+    "transcript": "Coordinator: Thanks for reaching out. Can I get your full name?\nPatient: My name is Priya Raman.\nCoordinator: Date of birth?\nPatient: My birthday is June 3rd, 1990.\nCoordinator: And a phone number?\nPatient: 425-555-0131.\nCoordinator: Where are you located?\nPatient: Bellevue, near the college. I have insurance through my job, Premera.\nCoordinator: What can we help with?\nPatient: I've been having a lot of anxiety and I'd like to find a counselor who takes my plan.",
+    "gold": {
+      "first_name": "Priya", "last_name": "Raman", "dob": "1990-06-03", "phone": "(425) 555-0131",
+      "city": "Bellevue", "insurance": "Commercial",
+      "needs": ["behavioral_health"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "call_08",
+    "notes": "Spanish speaker, eviction risk, dizziness reported; caregiver is husband.",
+    "transcript": "Coordinator: Hi, care team here. Who am I talking with?\nLuis (caregiver): Hi, I'm Luis. My wife's name is Rosa Jimenez, I'm calling for her.\nCoordinator: Her date of birth?\nLuis (caregiver): She was born on 02/11/1966.\nCoordinator: Best phone?\nLuis (caregiver): (509) 555-0154. We're in Pasco, 230 Desert Road.\nCoordinator: Language?\nLuis (caregiver): She speaks Spanish.\nCoordinator: Insurance?\nLuis (caregiver): Apple Health.\nCoordinator: What's going on?\nLuis (caregiver): We got an eviction notice and she's been dizzy a lot this week.",
+    "gold": {
+      "first_name": "Rosa", "last_name": "Jimenez", "dob": "1966-02-11", "phone": "(509) 555-0154",
+      "address": "230 Desert Road", "city": "Pasco", "language": "Spanish", "insurance": "Apple Health",
+      "caregiver_name": "Luis",
+      "needs": ["housing"], "symptoms_mentioned": ["dizziness"]
+    }
+  }
+]

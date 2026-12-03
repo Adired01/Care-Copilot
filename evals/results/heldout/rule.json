@@ -1,0 +1,155 @@
+{
+  "n_calls": 4,
+  "micro": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.888888888888889
+  },
+  "safety_symptom_recall": 1.0,
+  "ungrounded_rate": 0.0,
+  "doc_exact_match": 0.25,
+  "per_field": {
+    "first_name": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2
+    },
+    "last_name": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2
+    },
+    "dob": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1
+    },
+    "phone": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "address": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "city": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "language": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "insurance": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "member_id": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "caregiver_name": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "needs": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    },
+    "symptoms_mentioned": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "errors": [
+    {
+      "call": "heldout_01",
+      "field": "first_name",
+      "gold": "olga",
+      "pred": null
+    },
+    {
+      "call": "heldout_01",
+      "field": "last_name",
+      "gold": "petrova",
+      "pred": null
+    },
+    {
+      "call": "heldout_01",
+      "field": "dob",
+      "gold": "1952-04-30",
+      "pred": null
+    },
+    {
+      "call": "heldout_02",
+      "field": "first_name",
+      "gold": "henry",
+      "pred": null
+    },
+    {
+      "call": "heldout_02",
+      "field": "last_name",
+      "gold": "cole",
+      "pred": null
+    },
+    {
+      "call": "heldout_02",
+      "field": "address",
+      "gold": "7 bay street",
+      "pred": null
+    },
+    {
+      "call": "heldout_04",
+      "field": "needs",
+      "gold": [
+        "behavioral_health"
+      ],
+      "pred": []
+    }
+  ]
+}

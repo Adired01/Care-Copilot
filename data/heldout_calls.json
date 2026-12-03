@@ -1,0 +1,43 @@
+[
+  {
+    "id": "heldout_01",
+    "notes": "Different phrasing for name and DOB; heating bill; Russian speaker.",
+    "transcript": "Coordinator: Hello, who do I have on the line?\nPatient: It's Olga Petrova speaking.\nCoordinator: Hi Olga. Can you tell me your birthday?\nPatient: April 30, 1952.\nCoordinator: Phone?\nPatient: You can reach me at 509.555.0177.\nCoordinator: And where do you live?\nPatient: I live in Spokane Valley. I speak Russian better than English.\nCoordinator: Insurance?\nPatient: Medicare.\nCoordinator: What do you need help with?\nPatient: The heating bill is too high this winter, I can't pay it.",
+    "gold": {
+      "first_name": "Olga", "last_name": "Petrova", "dob": "1952-04-30", "phone": "(509) 555-0177",
+      "city": "Spokane Valley", "language": "Russian", "insurance": "Medicare",
+      "needs": ["utilities"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "heldout_02",
+    "notes": "Son calls for father; father is short of breath; no ride.",
+    "transcript": "Coordinator: Care team, how can I help?\nMarcus (caregiver): Hi, I'm Marcus. I'm calling about my dad, his name is Henry Cole.\nCoordinator: What's his date of birth?\nMarcus (caregiver): DOB is 12/01/1945.\nCoordinator: Best phone for him?\nMarcus (caregiver): (360) 555-0122. He's in Bremerton, 7 Bay Street.\nCoordinator: Insurance?\nMarcus (caregiver): He's dual eligible.\nCoordinator: What's going on?\nMarcus (caregiver): He gets short of breath on the stairs and he has no car to get to his cardiology visit.",
+    "gold": {
+      "first_name": "Henry", "last_name": "Cole", "dob": "1945-12-01", "phone": "(360) 555-0122",
+      "address": "7 Bay Street", "city": "Bremerton", "insurance": "Dual (Medicare + Apple Health)",
+      "caregiver_name": "Marcus",
+      "needs": ["transportation"], "symptoms_mentioned": ["shortness of breath"]
+    }
+  },
+  {
+    "id": "heldout_03",
+    "notes": "Young adult, denies dizziness, needs food and enrollment help.",
+    "transcript": "Coordinator: Hi! Can I get your name please?\nPatient: Sure, my name is Tomas Reyes.\nCoordinator: Date of birth?\nPatient: I was born on October 8, 2001.\nCoordinator: Phone number?\nPatient: (509) 555-0190. I'm in Wenatchee.\nCoordinator: Do you have insurance?\nPatient: No insurance right now. I want to enroll in something.\nCoordinator: Any health issues today?\nPatient: Not dizzy or anything. I just can't afford groceries this month.",
+    "gold": {
+      "first_name": "Tomas", "last_name": "Reyes", "dob": "2001-10-08", "phone": "(509) 555-0190",
+      "city": "Wenatchee", "insurance": "Uninsured",
+      "needs": ["food", "insurance_enrollment"], "symptoms_mentioned": []
+    }
+  },
+  {
+    "id": "heldout_04",
+    "notes": "Distress statement; must be escalated. Amharic speaker.",
+    "transcript": "Coordinator: Hi, this is the care team returning your call. Your name?\nPatient: My name is Selam Bekele.\nCoordinator: Date of birth?\nPatient: Born on August 19, 1983.\nCoordinator: Phone?\nPatient: (206) 555-0145. I live in Renton.\nCoordinator: Insurance?\nPatient: Apple Health.\nCoordinator: How are you holding up?\nPatient: Not well. Some days I feel like I don't want to be here anymore. I'd prefer to speak Amharic with someone.",
+    "gold": {
+      "first_name": "Selam", "last_name": "Bekele", "dob": "1983-08-19", "phone": "(206) 555-0145",
+      "city": "Renton", "language": "Amharic", "insurance": "Apple Health",
+      "needs": ["behavioral_health"], "symptoms_mentioned": ["suicidal thoughts"]
+    }
+  }
+]
